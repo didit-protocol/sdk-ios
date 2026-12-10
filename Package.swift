@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let version = "4.16.2"
+let version = "4.18.0"
 let releaseURL = "https://github.com/didit-protocol/sdk-ios/releases/download/\(version)"
 
 let package = Package(
@@ -28,52 +28,52 @@ let package = Package(
         .binaryTarget(
             name: "DiditSDKAllBinary",
             url: "\(releaseURL)/DiditSDK.xcframework.zip",
-            checksum: "0e8a5397fb5c09b630ee0962b161107312ce28ad87f3c67f2b65934008588df8"
+            checksum: "365880d15aabb0cdb0438a824b17614a02f20c671cc0633363da086b0a5a3b04"
         ),
         .binaryTarget(
             name: "DiditSDKCoreBinary",
             url: "\(releaseURL)/DiditSDK-Core.xcframework.zip",
-            checksum: "030cb78d018c90d52d626e90f79579e9c266013322d7a2f2b961e965e00504b6"
+            checksum: "d273428f0680b0518df6ef3c4180fe941ca1606d1c727b963091f884401e4fe3"
         ),
         .binaryTarget(
             name: "DiditSDKAutoDetectionBinary",
             url: "\(releaseURL)/DiditSDK-AutoDetection.xcframework.zip",
-            checksum: "555e9909cde2d3c62ad0af19d00ba5fc86e6cc52e18dea85446aabc6dd1e1efc"
+            checksum: "1be409801a940a78d870020c0d69ef5673bf4dd53041e9ee1d997506bc741f16"
         ),
         .binaryTarget(
             name: "DiditSDKNFCBinary",
             url: "\(releaseURL)/DiditSDK-NFC.xcframework.zip",
-            checksum: "b60bd5631000d9633eea785c26b487aa7be2c2b580b957c40a1b418ba8024279"
+            checksum: "22bcaa6e3be13dd8dde99fdf8933225ad7640f92122ea98d634155968a5eb79f"
         ),
         .binaryTarget(
             name: "DiditSDKAllLocationBinary",
             url: "\(releaseURL)/DiditSDK-Location.xcframework.zip",
-            checksum: "367c782c669d5c0128095dcc0fd83cd3f6bf40115bc740870f10c7746c50dfd1"
+            checksum: "f1079052ec6abe4dd9248e6bfa991a209a79fe2ace17eff6b01df3f2d59257a9"
         ),
         .binaryTarget(
             name: "DiditSDKCoreLocationBinary",
             url: "\(releaseURL)/DiditSDK-Core-Location.xcframework.zip",
-            checksum: "2b527eb0ac757e41f5c9ccd1aaf107a44a71a58ba93d06bfc0c36f39a610305e"
+            checksum: "15d13ba9f307d7e814bbf33008ab70ca9f7dfae2d8bf2dbd23bd2a467c683f51"
         ),
         .binaryTarget(
             name: "DiditSDKNFCLocationBinary",
             url: "\(releaseURL)/DiditSDK-NFC-Location.xcframework.zip",
-            checksum: "05d214a7e02ee48dfeca162e1d2d83d533a8aae875b6843f2e5ecd2d4ace3e78"
+            checksum: "e0d9c63060a368345de11436dd8749f966ca1d48c6616fbf3b0a80ee18f2b5b8"
         ),
         .binaryTarget(
             name: "DiditSDKSignalsBinary",
             url: "\(releaseURL)/DiditSDK-Signals.xcframework.zip",
-            checksum: "054f8a07645640050ae5a9f8c2deb4c520d3b15a77acacbc8bf32c87e201c5cd"
+            checksum: "1f4bb0e0468c5ad21df8c09e1e10f89735897818a4afa4a2bd1c9d7281f63ffe"
         ),
         .binaryTarget(
             name: "OpenSSLBinary",
             url: "\(releaseURL)/OpenSSL.xcframework.zip",
-            checksum: "c1495bf55c5cb5f66beac40666825b87ef3164e7e93f8228a30cfe455d442e55"
+            checksum: "113a53043930664a97adfa3e9f85ff778b97386d346b8f30ed6e0b0c24d215db"
         ),
         .binaryTarget(
             name: "DiditAuthBinary",
             url: "\(releaseURL)/DiditAuth.xcframework.zip",
-            checksum: "3315b1c04a6cf06f38b2f378443f00717179aa7bd728527df3e0dd5ff0e81b08"
+            checksum: "2f25c807a59c3a742b8b0f297a2d8e3e3cb37c46c129a6206b9bb710c58037af"
         )
     ]
 )
